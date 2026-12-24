@@ -1,7 +1,7 @@
 # BeautyBook: Business Plan
 
 **Tagline:** Your Beauty. Your Time. Your Booking.
-**Status:** Weekend 2. The project foundation is being built.
+**Status:** Weekend 2. The project foundation is built: landing page, backend check and database. Booking is not built yet.
 **Research date:** 22 December 2026. Prices change, so re-check them before making decisions.
 
 ## How to read this document
