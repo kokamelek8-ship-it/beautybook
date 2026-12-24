@@ -1,0 +1,17 @@
+# Installed packages and build results
+node_modules/
+dist/
+
+# Private settings
+.env
+.env.*
+!.env.example
+
+# The local database
+backend/data/*
+!backend/data/.gitkeep
+
+# Computer and editor files
+.DS_Store
+Thumbs.db
+*.log

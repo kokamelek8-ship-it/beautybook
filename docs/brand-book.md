@@ -1,13 +1,13 @@
 # BeautyBook: Brand Book
 
-<p align="center"><img src="brand/logo-tagline-light.svg" alt="BeautyBook logo with the tagline Your Beauty, Your Time." width="380"></p>
+<p align="center"><img src="brand/logo-tagline-light.svg" alt="BeautyBook logo with the tagline Your Beauty. Your Time. Your Booking." width="380"></p>
 
 ## 1. Who we are
 
 | | |
 |---|---|
 | **Name** | BeautyBook. One word, capital B twice |
-| **Tagline** | Your Beauty, Your Time. |
+| **Tagline** | Your Beauty. Your Time. Your Booking. |
 | **Promise** | Booking a beauty appointment is easy, clear and pleasant |
 | **Personality** | Elegant, warm, modern, trustworthy |
 | **We are not** | Loud, childish, cold or complicated |
@@ -40,22 +40,25 @@ The symbol is an **open book whose pages bloom into a flower**. The book stands 
 
 | Colour | Hex | RGB | Use |
 |---|---|---|---|
-| **Rose pink** | `#E8A6BD` | 232, 166, 189 | Highlights, icons, selected areas |
+| **Rose pink** | `#E8A6BD` | 232, 166, 189 | Shapes, highlights, selected areas |
 | **Soft pink** | `#FFF0F5` | 255, 240, 245 | Page and section backgrounds |
-| **Plum** | `#633B54` | 99, 59, 84 | Main buttons, headings, links |
+| **White** | `#FFFFFF` | 255, 255, 255 | Page backgrounds, cards and forms |
+| **Gold** | `#C9A24B` | 201, 162, 75 | Thin lines, icons and small details. Never text on white |
+
+Pink, white and gold are the colours people should remember. Plum is the quiet dark colour that keeps text and buttons readable.
 
 ### Supporting colours
 
 | Colour | Hex | Use |
 |---|---|---|
+| **Plum** | `#633B54` | Main buttons, headings, links |
 | Deep plum | `#2E1A27` | Main text, dark-mode background |
 | Muted plum | `#7A5A6E` | Secondary text |
-| White | `#FFFFFF` | Cards and forms |
 | Success green | `#2F6B4F` | Booking confirmed |
 | Warning amber | `#8A5A00` | Needs attention |
 | Error red | `#A32638` | Errors, cancellations |
 
-A good balance is about 60% white and soft pink, 30% plum and 10% rose pink.
+A good balance is about 70% white and soft pink, 15% rose pink, 10% plum and 5% gold.
 
 ### Readable colour combinations
 
@@ -69,6 +72,9 @@ The accessibility standard WCAG AA asks for at least 4.5:1 for normal text.
 | Plum on soft pink | 8.33 | Yes |
 | Muted plum on soft pink | 5.42 | Yes |
 | Plum on rose pink | 4.65 | Yes |
+| Gold on deep plum | 6.77 | Yes |
+| **Gold on plum** | **3.83** | **No, only large text or decoration** |
+| **Gold on white** | **2.40** | **No, decoration only** |
 | **Rose pink on white** | **1.98** | **No, decoration only** |
 | **White on rose pink** | **1.98** | **No** |
 
@@ -117,7 +123,7 @@ We design for the phone first, then add space and columns on larger screens.
 - Real salons and real work, natural light, soft tones.
 - Show people of different ages, hair types and styles.
 - Always ask permission to use a photo.
-- Icons: simple rounded lines, 24 px, plum.
+- Icons: simple rounded lines, 24 px, plum or gold. A gold icon always has a text label beside it.
 
 ## 7. How we write
 

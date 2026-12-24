@@ -1,0 +1,31 @@
+/* Brand values from docs/brand-book.md. Change a colour or size here, not in other files. */
+:root {
+  --white: #ffffff;
+  --soft-pink: #fff0f5;
+  --rose: #e8a6bd;
+  --gold: #c9a24b; /* lines and shapes only, never text on white */
+  --plum: #633b54;
+  --deep-plum: #2e1a27;
+  --muted-plum: #7a5a6e;
+
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: Poppins, Arial, sans-serif;
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-12: 96px;
+
+  --radius: 12px;
+  --content-width: 1200px;
+  --side-margin: var(--space-2);
+}
+
+@media (min-width: 640px) {
+  :root {
+    --side-margin: var(--space-3);
+  }
+}

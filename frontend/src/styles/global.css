@@ -1,0 +1,398 @@
+/* Styles are written for phones first. Larger screens add to them with min-width. */
+
+/* Basics */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* keeps headings clear of the fixed header */
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--deep-plum);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2 {
+  color: var(--plum);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+:focus-visible {
+  outline: 3px solid var(--plum);
+  outline-offset: 3px;
+}
+
+.container {
+  width: 100%;
+  max-width: calc(var(--content-width) + 2 * var(--side-margin));
+  margin-inline: auto;
+  padding-inline: var(--side-margin);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 var(--space-3);
+  border-radius: var(--radius);
+  background: var(--plum);
+  color: var(--white);
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 200ms ease;
+}
+
+.button:hover {
+  background: var(--deep-plum);
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-2);
+  top: -100px;
+  z-index: 2;
+  padding: var(--space-1) var(--space-2);
+  background: var(--plum);
+  color: var(--white);
+}
+
+.skip-link:focus {
+  top: var(--space-1);
+}
+
+/* Header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--soft-pink);
+}
+
+.header__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+}
+
+.header__logo img {
+  margin-left: -10px; /* the file has empty space on its left side */
+  width: 160px;
+  height: auto;
+}
+
+.header__toggle {
+  min-width: 48px;
+  min-height: 48px;
+  border: 0;
+  background: none;
+  color: var(--plum);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.header__nav {
+  display: none;
+  width: 100%;
+  padding-bottom: var(--space-1);
+}
+
+.header__nav--open {
+  display: block;
+}
+
+.header__nav a {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  border-top: 1px solid var(--rose);
+  color: var(--plum);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.header__nav a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+/* Hero */
+.hero {
+  overflow: hidden;
+  background: var(--soft-pink);
+}
+
+.hero__inner {
+  display: grid;
+  gap: var(--space-4);
+  padding-block: var(--space-4) var(--space-6);
+}
+
+.hero h1 span {
+  display: block;
+}
+
+.hero__intro {
+  max-width: 46ch;
+  margin-block: var(--space-2) var(--space-3);
+}
+
+.hero__note {
+  margin-top: var(--space-2);
+  color: var(--muted-plum);
+  font-size: 14px;
+}
+
+.bloom {
+  width: 100%;
+  max-width: 560px;
+  margin-inline: auto;
+}
+
+.bloom__back {
+  fill: var(--rose);
+  opacity: 0.35;
+}
+
+.bloom__front {
+  fill: var(--rose);
+  opacity: 0.6;
+}
+
+.bloom__centre,
+.bloom__book {
+  fill: var(--plum);
+}
+
+.bloom__line {
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 1.5;
+}
+
+/* Sections */
+.section {
+  padding-block: var(--space-8);
+}
+
+.section--pink {
+  background: var(--soft-pink);
+}
+
+.section--plum {
+  background: var(--plum);
+  color: var(--white);
+}
+
+.section--plum h2 {
+  color: var(--white);
+}
+
+/* How it works */
+.steps {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.steps li {
+  padding-top: var(--space-2);
+  border-top: 2px solid var(--gold);
+}
+
+.steps__number {
+  color: var(--plum);
+  font-family: var(--font-heading);
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.steps p,
+.services__list p {
+  color: var(--muted-plum);
+}
+
+/* Services */
+.services {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.services__list li {
+  padding-block: var(--space-2);
+  border-bottom: 1px solid var(--rose);
+}
+
+.services__list h3 {
+  color: var(--plum);
+}
+
+/* For salons */
+.salons__intro p {
+  max-width: 56ch;
+  margin-top: var(--space-2);
+}
+
+.salons__points {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.salons__points li {
+  padding-left: var(--space-2);
+  border-left: 2px solid var(--gold);
+}
+
+/* Footer */
+.footer {
+  padding-block: var(--space-6);
+  background: var(--deep-plum);
+  color: var(--soft-pink);
+  font-size: 14px;
+}
+
+.footer img {
+  margin-left: -12px; /* the file has empty space on its left side */
+}
+
+.footer__inner {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.footer__tagline {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Tablet and larger */
+@media (min-width: 640px) {
+  .header__toggle {
+    display: none;
+  }
+
+  .header__nav {
+    display: flex;
+    gap: var(--space-4);
+    width: auto;
+    padding: 0;
+  }
+
+  .header__nav a {
+    border: 0;
+  }
+
+  .footer__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .services__list li {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: baseline;
+    gap: var(--space-3);
+  }
+}
+
+@media (min-width: 768px) {
+  .steps,
+  .salons__points {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+  }
+}
+
+/* Computer */
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 48px;
+  }
+
+  h2 {
+    font-size: 32px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  .hero__inner {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding-block: var(--space-8) var(--space-12);
+  }
+
+  .section {
+    padding-block: var(--space-12);
+  }
+
+  .services {
+    grid-template-columns: 1fr 1.5fr;
+    gap: var(--space-8);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+}

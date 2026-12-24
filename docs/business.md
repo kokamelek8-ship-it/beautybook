@@ -1,7 +1,7 @@
 # BeautyBook: Business Plan
 
-**Tagline:** Your Beauty, Your Time.
-**Status:** Planning. No application code exists yet.
+**Tagline:** Your Beauty. Your Time. Your Booking.
+**Status:** Weekend 2. The project foundation is being built.
 **Research date:** 22 December 2026. Prices change, so re-check them before making decisions.
 
 ## How to read this document
@@ -190,7 +190,7 @@ Sixty salons is about 4.5% of Prishtina's registered salons. It is a goal **[ASS
 | **Existing alternatives** | Phone, Instagram, Viber, WhatsApp, paper notebook, Shik, Pretty, Në Termin, Termini im |
 | **2. Customer segments** | Salons with 1 to 5 staff (paying). Women aged 18 to 45 who book by phone (free). Visiting diaspora (free). |
 | **Early adopters** | Prishtina nail, lash and hair salons that already take bookings through Instagram |
-| **3. Unique value proposition** | *Your Beauty, Your Time.* Book a trusted salon in under a minute. For salons: a full calendar without the phone calls. |
+| **3. Unique value proposition** | *Your Beauty. Your Time. Your Booking.* Book a trusted salon in under a minute. For salons: a full calendar without the phone calls. |
 | **4. Solution** | Salon pages with prices, real free times, online booking, simple salon and staff calendar, reminders |
 | **5. Channels** | Salon visits, Instagram and TikTok, QR codes in salons, salon links in Instagram bios, referrals |
 | **6. Revenue streams** | Monthly salon subscription: Solo €9, Studio €19. No commission. Free for customers. |
@@ -220,7 +220,7 @@ These prices are an **[ASSUMPTION]**. They sit below Shik (about €16.22) and P
 
 ## 7. Estimated monthly costs
 
-The tools below are examples for budgeting. The technology has not been chosen yet.
+> **Needs review.** We have since chosen React, Express and SQLite. SQLite is a single file and needs hosting with a permanent disk, so the hosting and database rows below will change. Price them again when hosting is chosen. The break-even sums depend on them. **[TO VERIFY]**
 
 | Item | While testing | After launch | Source |
 |---|---|---|---|

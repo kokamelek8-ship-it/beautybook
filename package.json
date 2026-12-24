@@ -1,0 +1,21 @@
+{
+  "name": "beautybook",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently --names website,backend --prefix-colors magenta,yellow \"npm run dev --workspace frontend\" \"npm run dev --workspace backend\"",
+    "db:migrate": "npm run db:migrate --workspace backend",
+    "test": "npm test --workspace backend",
+    "build": "npm run build --workspace frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
